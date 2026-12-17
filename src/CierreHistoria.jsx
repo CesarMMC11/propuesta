@@ -82,7 +82,7 @@ export default function CierreHistoria() {
       <div className="w-full max-w-xs mt-8 rounded-lg overflow-hidden shadow-xl bg-white p-2 border border-[#e8dcc7]">
         <video
           ref={videoRef}
-          src="public/video.mp4"
+          src="/video.mp4"
           autoPlay
           muted
           loop
